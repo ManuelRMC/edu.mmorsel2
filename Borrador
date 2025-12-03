@@ -1,0 +1,28 @@
+CONTROLADORES con Inicio.
+Servicios con:
+- El Gestor de los métodos del menú principal.
+- El gestor de los métodos del submenú.
+- La encargada de las operativas de la aplicación.
+
+El menú y submenú deben implementar interfaz.
+
+FORMA CÍCLICA AMBOS MENÚS.
+
+--- MENÚ PRINCIPAL ---
+
+1. Abrir submenú. (Submenú abierto)
+2. Cerrar menú. ("Cerrando el menú principal.")
+default: "Por favor, seleccione una de las opciones puestas."
+
+Seleccione una de las opciones:
+
+------------------------------------------------------------------------
+
+--- SUBMENÚ ---
+
+1. Solicitar el tamaño de la base.
+2. Dibujar un triángulo.
+3. Volver al menú principal. ("Volviendo al menú principal.")
+default: "Por favor, seleccione una de las opciones puestas."
+
+Seleccione una de las opciones:
